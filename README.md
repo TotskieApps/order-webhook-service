@@ -1,4 +1,4 @@
-# API and Webhook Practice
+# order-webhook-service
 
 Two small Python scripts that show how to work with APIs.
 
